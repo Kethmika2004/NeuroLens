@@ -1,0 +1,35 @@
+{
+  "counts_by_source_class": {
+    "Testing/glioma": 400,
+    "Testing/meningioma": 400,
+    "Testing/notumor": 400,
+    "Testing/pituitary": 400,
+    "Training/glioma": 1400,
+    "Training/meningioma": 1400,
+    "Training/notumor": 1400,
+    "Training/pituitary": 1400
+  },
+  "disclaimer": "Research and portfolio use only. Not for diagnosis or clinical decisions.",
+  "max_dhash_distance": 3,
+  "original_cross_source_groups": 430,
+  "seed": 42,
+  "split_class": {
+    "test/glioma": 209,
+    "test/meningioma": 213,
+    "test/notumor": 79,
+    "test/pituitary": 202,
+    "train/glioma": 978,
+    "train/meningioma": 994,
+    "train/notumor": 367,
+    "train/pituitary": 944,
+    "val/glioma": 209,
+    "val/meningioma": 213,
+    "val/notumor": 79,
+    "val/pituitary": 202
+  },
+  "status": {
+    "conflict": 537,
+    "duplicate": 1974,
+    "kept": 4689
+  }
+}
